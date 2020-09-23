@@ -17,3 +17,28 @@ Random initialization trap
 
    
 choosing the right num of clusters - elbow method - plot WCSS vs optimal no: of clusters. 
+
+**Hierarchical clustering**
+
+two type
+* agglomerative - bottom up
+* divisive - opposite of agglomerative 
+
+Agglomerative 
+
+Step 1 : Make each data point a single point cluster -> that forms N clusters
+Step 2 : Take the 2 closest data points and make them one cluster -> that forms N-1 clusters
+Step 3 : Take the two closest clusters and make them one cluster -> that forms N-2 clusters
+Step 4 : Repeat step 3 until we have only one cluster
+Finish
+
+Euclidean distance b/w p1 & p2 = sqrt root of ((x2-x1)^2 + (y2-y1)^2 )
+
+Dendograms
+
+memory of HC algorithm
+
+dissimilarity threshold is set. once the threshold is set, we will see how many clusters r there with euclidean dist below this threshold 
+
+optimal number of clusters - better to find them by using threashold to cut the largest euclidean distance in Dendograms 
+
