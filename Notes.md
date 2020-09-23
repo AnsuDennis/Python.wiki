@@ -43,9 +43,21 @@ forward looking variable or overfitting model can make too good model. So need t
 forward looking variable - It shouldn't be in the data because it is not looking into future. like 0 credit score customers left the bank and the model is getting good % because of their absence 
 overfitting model - new dataset make model perform less accurately as model is over fitting the existing dataset 
 
+u should choose the model based on whether ur problem is linear or non linear. 
+if problem is linear, then go for logistic regression or SVM. 
+if problem is non-linear, then go for K-NN, Naive Bayes, Decision Tree or Random Forest
 
+then from business point of view, u would rather use 
 
+-logistic regression or naive bayes when u want to rank ur predictions by their probability. For ex if u want to rank ur customers from the highest probability that they buy a certain pdt, to the lowest probability. eventually that allows u to target ur marketing campaigns. And of course for this type of business pbm, u should use logistic regression if ur prbm is linear, and naive bayes if ur prbm is nonlinear. 
 
+SVM when u want to predict which segment ur customer belong to. segments can b any king of segments, for example some market segments u identified earlier with clustering. 
+
+-decision tree when u want to have clear interpretation of ur model results 
+
+-random tree when u r just looking for high performance with less need for interpretation 
+
+The hyperparameters r parameters that r not learnt and that are fixed values inside the model equations. For ex, the regularization parameter lambda or the penalty parameter C r hyperparameters. so far we used the default value of these hyperparameters, & v haven't serached for their optimal value so that ur model reaches even hiher performance. finding their optimal value is exactly what parameter tuning is abt. 
 
 
 
