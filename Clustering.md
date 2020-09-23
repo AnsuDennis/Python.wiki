@@ -13,5 +13,7 @@ Clustering is similar to classification, but the basis is diff. In clustering u 
 
 Random initialization trap 
 
- 
+ selection of centroids at the beginning of the algorithm can dictate the clusters formed. instead of true clusters we might get clusters which are equidist from centroid selected. k-means ++ is the solution for this. 
 
+   
+choosing the right num of clusters - elbow method - plot WCSS vs optimal no: of clusters. 
