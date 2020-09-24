@@ -44,3 +44,10 @@ recommender system similar to apriori. Eclat algorithm has support
 
 Movie Recommendation : support (M) = num of users watchlist containing movie M / total num of users watchlist 
 Market Basket Optimization : support (I) = num of transactions containing item I / total num of transactions
+
+Algorithm 
+
+Step 1: Set a min support
+Step 2: take all subsets in transactions having higher support than min support 
+Step 3: sort these subsets by decreasing support 
+
