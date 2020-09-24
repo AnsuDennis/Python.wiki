@@ -27,10 +27,10 @@ and the lift = 17.5/10 = 1.75
 
 **Algorithm**
 
-Step 1 : Set up min support & confidence
-Step 2 : take all subsets in transactions having higher support than min support 
-Step 3 : take all rules of these subsets having higher confidence than min confidence
-Step 4 : sort the rules by decreasing lift
+* Step 1 : Set up min support & confidence
+* Step 2 : take all subsets in transactions having higher support than min support 
+* Step 3 : take all rules of these subsets having higher confidence than min confidence
+* Step 4 : sort the rules by decreasing lift
 
 rule with highest lift is something v need to look into to based for creating business rule / insight 
 
@@ -47,7 +47,7 @@ Market Basket Optimization : support (I) = num of transactions containing item I
 
 Algorithm 
 
-Step 1: Set a min support
-Step 2: take all subsets in transactions having higher support than min support 
-Step 3: sort these subsets by decreasing support 
+* Step 1: Set a min support
+* Step 2: take all subsets in transactions having higher support than min support 
+* Step 3: sort these subsets by decreasing support 
 
