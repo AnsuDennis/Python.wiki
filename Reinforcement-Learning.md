@@ -6,5 +6,25 @@ In this part, u will understand and learn how to implement the following ~ model
 
 # Upper confidence bound(UCB)
 
-challenge 
+The multi-armed bandit prbm 
+
+* we have d arms. for ex: arms r ads that v display to users each time they connect to a web page 
+* each time a user connects to this web page, that makes a round 
+* at each round n, we choose one ad to display to the user 
+* at each round n, ad i gives reward ri(n) elem of {0,1}:ri(n) = 1 if the user clicked on the ad i, 0 if the user didn't
+* our goal is to maximize the total reward we get over many rounds 
+
+Algorithm
+
+* Step 1: 
+At each round n, we consider 2 num for each ad i:
+* * Ni(n) - the num of times the ad i was selected up to round n,
+* * Ri(n) - the sum of rewards of the ad i up to round n 
+* Step 2: 
+from these 2 num we compute:
+* * the ave reward of ad i up to round n  ri(n) = Ri(n) / Ni(n)
+* * the confidence interval at round n 
+* Step 3: 
+we select the ad i that has max UCB which is sum of step 2 o/p s 
+
 
