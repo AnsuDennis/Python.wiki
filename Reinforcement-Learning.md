@@ -14,7 +14,7 @@ The multi-armed bandit prbm
 * at each round n, ad i gives reward ri(n) elem of {0,1}:ri(n) = 1 if the user clicked on the ad i, 0 if the user didn't
 * our goal is to maximize the total reward we get over many rounds 
 
-Algorithm
+UCB Algorithm
 
 * Step 1: 
 At each round n, we consider 2 num for each ad i:
@@ -26,5 +26,29 @@ from these 2 num we compute:
 * * the confidence interval at round n 
 * Step 3: 
 we select the ad i that has max UCB which is sum of step 2 o/p s 
+
+# 2. Thompson Sampling
+
+Algorithm
+
+* Step 1: 
+At each round n, we consider 2 num for each ad i:
+N ito1 (n) - the no of times the ad i got reward 1 up to round n
+N ito0 (n) - the no of times the ad i got reward 0 up to round n
+* Step 2:
+for each ad i, we take a random draw from the distribution 
+* Step 3: we select the ad that that highest draw
+
+everytime u add info distribution becomes more & more refined. 
+
+UCB - deterministic. it is very st fwd of wht is going to happen. it knows wht the variable r to b used    
+ UCB needs update at every round - algorithm need to b updated to 
+
+Thompson - probabilistic,
+can accommodate delayed feedback - ex websites/ ads where u could not get instant feedback
+better empirical evidence
+better than UCB
+
+
 
 
