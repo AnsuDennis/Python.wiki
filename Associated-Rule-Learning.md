@@ -36,6 +36,11 @@ rule with highest lift is something v need to look into to based for creating bu
 
 Amazon news, etc .. use combinations of specifically tailor made algorithm. Apriori is base 
 
+# 2. Eclat
 
+recommender system similar to apriori. Eclat algorithm has support 
 
+## Support 
 
+Movie Recommendation : support (M) = num of users watchlist containing movie M / total num of users watchlist 
+Market Basket Optimization : support (I) = num of transactions containing item I / total num of transactions
