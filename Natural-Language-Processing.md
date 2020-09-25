@@ -11,9 +11,18 @@ Seq2Seq is cutting edge(most powerful) models which come under DNLP (sub section
  
 # Classical vs Deep Learning Models 
 
-
+1. if / Else rules(Chatbot) [NLP]
+2. Audio frequency component analysis (Speech recognition)[NLP] - look at sound waves to identify the wave forms 
+3. Bag-of-words model (classification)[NLP] 
+4. CNN for text recognition (classification) [DNLP] 
+5. Seq2Seq(many applications) [DNLP]
 
 # Bag-Of-Words
+
+construct bag of word vector with 20,000 element long
+1st : SOS - start of sentence 
+2nd : EOS - end of sentence 
+last elem : Special words - to map all words which are not in 20000 elem list 
 
 Seq2Seq / Chatbots are not in scope
 
