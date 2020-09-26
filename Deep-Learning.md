@@ -106,3 +106,4 @@ classification error - did NN get it right or not. It is not a good measure of p
 mean squared error -   sum of squared errors (actual result 1 or 0 - predicted result) ^ 2
 cross - entropy : will help NN get to optimal state. It is only works(preferred) for classification. If  regression use mean squared error
 
+https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/
