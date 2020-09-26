@@ -90,6 +90,7 @@ pooled feature map will b taken and flattened to 1 column vector.
 ### Step 4: Full Connection 
 o/p neurons learn which of fully connected neurons to listen to 
 
+### Summary
 We applied filters(feature detectors) on the input image to create feature map. This comprise our convolution layer on top of which we applied ReLu to remove any linearity or increase non-linearity. Then we applied pooling layer to the convolutional layer to convert every feature map to pooled feature map. There r many advantages of pooled feature map 
 * by pooling v disregarding insignificant information while preserving main features
 * max of values r taken so v r according for any distortion
