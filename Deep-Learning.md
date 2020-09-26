@@ -7,20 +7,60 @@ Deep Learning is most existing and powerful branch of machine learning. ~ models
 * deep Boltzmann m/c for recommendation s/m
 * auto encoders for recommendation s/m
 
-Geoffrey Hinton - Godfather of Deep Learning 
+Geoffrey Hinton - Godfather of Deep Learning . Deep learning is to replicate the human brain so we need to recreate neuron
 
 ## Neuron 
 ~ is the basic building block of artificial neural n/w. 
 
+In human brain, dendrites r receivers for signals for neuron and axon are transmitters of signal for neuron.
+synapse - transmission of signal from axons to dendrites (#**todo **check it)
+inputs = for humans its senses (ear,nose,skin,eyes,taste) = for DL input values or variables(independent variable) 
+passing this input to neuron is synapse in DL 
+Standardize or normalize the independent  variables based on the situation 
+output value can b continuous(price), integer or categorical 
+
+weights r how neural n/w learns. they get adjusted by training - gradient, descend & backpropagation come to play depending on them 
+ neuron takes added of all weighted sum 
+
 ## Activation Function 
+1. Threshold function 
+ if value is less than 0, then threshold func passes 0. if value is greater than or equal to 0, then threshold func passes 1. 
+
+2. Sigmoid function
+ Is smooth gradual progressions  
+x = value of weighted sum
+
+3. Rectifier function
+one of the most used func 
+
+4. Hyperbolic tangent(tanh)
+similar to Sigmoid. however the values go below 0
+
+assuming the DV is binary then we can use either threshold or sigmoid function 
+
+we might apply rectifier function in hidden layer and sigmoid function in output layer 
 
 ## How neural n/w work
+consider we have area, bedrooms, distance to city & age of property as inputs. NN needed to calculate price 
 
 ## How neural n/w learn
+cost function = sum of 1/2 * (y hat - y) ^ 2 where y hat is predicted o/p and y is actual o/p
+for NN to learn backpropagation is needed. It happens when error(diff of y hat & y) is back propagated and weights are adjusted accordingly
 
 ## Gradient Descent 
+curse of dimensionality - 
 
 ## Stochastic Gradient Descent 
+mini batch gradient descent b/w Gradient Descent & Stochastic Gradient Descent   
 
 ## Backpropagation 
 
+training the ANN with Stochastic Gradient Descent 
+
+* Step 1: Randomly initialize the weights to small numbers close to 0(bot not 0)
+* Step 2: input the 1st observation of ur dataset in the i/p layer each feature in 1 i/p node
+* Step 3: forward propagation - from left to right, the neurons r activated in a way that the impact of each neuron's activation is lmted by the weights. Propagate the activations until getting the predicted result y. 
+* Step 4: compare the predicted result to the actual result. Measure the generated error
+* Step 5: back propagation - from right to left, the error is back propagated. Update the weights according to how much they r responsible for the error. the learning rate decides by how much we update the weights
+* Step 6: Repeat steps 1 to 5 & update the weights after each observation(reinforcement learning). Or repeat steps 1 to 5 but update the weight only after a batch of observations(batch learning)
+* Step 7: When the whole training set passes through the ANN, that makes an epoch. Redo more epochs.
