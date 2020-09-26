@@ -64,3 +64,31 @@ training the ANN with Stochastic Gradient Descent
 * Step 5: back propagation - from right to left, the error is back propagated. Update the weights according to how much they r responsible for the error. the learning rate decides by how much we update the weights
 * Step 6: Repeat steps 1 to 5 & update the weights after each observation(reinforcement learning). Or repeat steps 1 to 5 but update the weight only after a batch of observations(batch learning)
 * Step 7: When the whole training set passes through the ANN, that makes an epoch. Redo more epochs.
+
+
+# Convolutional Neural Network 
+
+Yann Lecun grand father of Convolutional Neural Network 
+
+### Step 1: Convolution
+Basically combines integration of 2 funcs and shows how 1 func changes another 
+feature detector - v r using 3 by 3. (filter , kernel)
+stride here one pixel. 
+
+input image x feature detector = feature map (convolved feature/activation map). This is to make image smaller. faster 7 x 7 input + 3 x 3 detector = 5 x 5 feature map
+
+we create many feature maps to obtain our 1st convolution layer
+
+### Step 1(B) - ReLU layer 
+
+### Step 2: Max Pooling
+v take feature map and then apply pooling (downsampling)> take max of 2 x 2 matrix with stride of 2 pixels > by pooling v disregarding information > max of values r taken so v r according for any distortion > we r reducing size and parameters by 75 % here > v r removing overfitting also by removing insignificant data 
+
+### Step 3: Flattening
+pooled feature map will b taken and flattened to 1 column vector.  
+
+### Step 4: Full Connection 
+
+
+
+softmax & Cross-Entropy
