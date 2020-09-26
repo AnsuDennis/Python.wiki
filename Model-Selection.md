@@ -1,3 +1,3 @@
-K - fold cross validation : measure in most relevant way the performance of each of future ML models
-Grid search : technique that allows u to find the best version of the model by finding the optimal parameters leading to best score of performance. If u r doing regression then optimal hyper parameters to find best r squared . If u r doing classification hyper parameters for highest accuracy  
-XG Boost : most powerful models in ML 
+* K - fold cross validation : measure in most relevant way the performance of each of future ML models
+* Grid search : technique that allows u to find the best version of the model by finding the optimal parameters leading to best score of performance. If u r doing regression then optimal hyper parameters to find best r squared . If u r doing classification hyper parameters for highest accuracy  
+* XG Boost : most powerful models in ML 
