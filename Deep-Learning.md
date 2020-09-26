@@ -88,7 +88,20 @@ v take feature map and then apply pooling (downsampling)> take max of 2 x 2 matr
 pooled feature map will b taken and flattened to 1 column vector.  
 
 ### Step 4: Full Connection 
+o/p neurons learn which of fully connected neurons to listen to 
 
+We applied filters(feature detectors) on the input image to create feature map. This comprise our convolution layer on top of which we applied ReLu to remove any linearity or increase non-linearity. Then we applied pooling layer to the convolutional layer to convert every feature map to pooled feature map. There r many advantages of pooled feature map 
+* by pooling v disregarding insignificant information while preserving main features
+* max of values r taken so v r according for any distortion
+* we r reducing size and parameters of the initial image
+* v r removing overfitting also by removing insignificant data 
+we flatten this pooled feature map into one long vector and input it to artificial neural network. This fully connected neural network is trained by forward and backward propagation. Not only the weights r trained but the feature detectors r adjusted. in the end u have fully functional ANN   
 
+### softmax & Cross-Entropy
+Softmax function when applied to the CNN output will converts them to values b/w 0 and 1 which will adds up to 1. It comes in hand with 
+cross-entropy function. 
 
-softmax & Cross-Entropy
+classification error - did NN get it right or not. It is not a good measure of performance especially for back propagation  
+mean squared error -   sum of squared errors (actual result 1 or 0 - predicted result) ^ 2
+cross - entropy : will help NN get to optimal state. It is only works(preferred) for classification. If  regression use mean squared error
+
