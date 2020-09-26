@@ -28,3 +28,12 @@ Goal to identify correction b/w variables and identify patterns in data
 https://plotly.com/python/pca-visualization/
 
 PCA is trying to learn relationship b/w x & y values.  
+
+## Linear Discriminant Analysis (LDA)
+
+Used in preprocessing step and goal is to project dataset to lower dimensional space. LDA is diff from PCA because in addition to finding the component axises with LDA we r interested in the axes that maximize the separation b/w multiple classes. project feature space to small subspace while maintaining the class discriminatory information. 
+
+Both PCA & LCA r linear transformation techniques used for dimensional reduction. PCA is described as unsupervised but LDA is supervised because of the relation to the dependent variable. 
+
+* PCS - component axes that maximize the variance
+* LDA - maximizing the component axes for class separation 
