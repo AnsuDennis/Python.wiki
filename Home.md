@@ -8,7 +8,7 @@ Interception of Computer science + Maths & Statistics + Business Domain Knowledg
 * DB & data process : cleaning of data, storage and manipulation 
 * (Neurocomputing, ML, Pattern recognition) : Teaching computers how to learn without being explicitly programed. Once u r comfortable on the 1st 4
 
-**Other skills **
+**Other skills**
 * Communication 
 * Presentation 
 * Domain Knowledge 
@@ -23,6 +23,12 @@ Interception of Computer science + Maths & Statistics + Business Domain Knowledg
 
 
 # Data Preparation
+
+**Raw data** > ETL > DB > Analyze > Visualize > **Insights**
+ETL + DB = 70 % of time 
+
+## Data warehousing : 
+
 
 
 # Communication & Presentation
